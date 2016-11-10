@@ -1,0 +1,1 @@
+This is the main page for holding all of the diary pages dividing week by week. 

@@ -16,9 +16,14 @@ It does not return values in real time or at least I don't know how to make it t
 
 ##What could not be done 
 Quartic solving is not touched at all. 
+
 Reducing roots. 
+
+Testing extreme possibilities. 
 
 ##What will be done 
 A great feature for this program is that it can reduce reducible roots. 
+
 E.g: the only root for (x+1)^3 or  x^3 + 3x^2 +3x+1 is -1.
+
 In this program :\sqrt[3]{\frac{0}{1}+ \frac{1}{2}\sqrt{\frac{0}{1}}}- \sqrt[3]{\frac{0}{1}+ \frac{1}{2}\sqrt{\frac{0}{1}}} +\frac{-1}{1}
